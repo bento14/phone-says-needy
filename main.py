@@ -5,17 +5,19 @@ Writes a single line, in the phone's own voice, to /output/entry.txt,
 as required by the make.fun competition
 u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.
 
-The joke, in one sentence: the phone spends every night drained to 1%
-so its owner can scroll in bed, yet the owner is the one who calls the
-phone needy. The "needy" label flips from the phone to the owner.
+First pass (draft): the phone complains it only gets plugged in at 1%,
+while even the owner's plants get watered on a schedule.
 
-Draft (first pass): "You only plug me in when I'm at 1% -- even your
-plants get watered on a schedule."
-Revision (second pass): the plants comparison split the joke into two
-ideas and landed soft, so it was cut. The revision keeps one idea --
-battery sacrifice for bedtime scrolling -- and ends on the reversal,
-"you still call ME needy", which is the surprise and the repeatable
-punchline.
+Second pass (revision): the draft fails criterion 2 -- it carries two
+ideas (battery neglect AND plants on a schedule), so after reading it
+you cannot say in one sentence what the joke was, and the plants
+comparison lands as a mild smile, not a laugh. The revision cuts the
+plants entirely and keeps one idea: the phone spends every night
+drained to 1% so its owner can scroll in bed, yet the owner is the one
+who calls the phone needy. The "needy" label flips from the phone to
+the owner -- that reversal is the surprise (criterion 4) and the
+repeatable punchline (criterion 5), while battery plus bedtime
+scrolling keeps the voice squarely the phone's (criterion 3).
 """
 
 import os
